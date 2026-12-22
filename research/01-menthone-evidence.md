@@ -88,3 +88,84 @@ Both Maa papers are open access (CC BY-NC-ND), so a person can read them free at
 | "Menthone dominant in seizure-scented sweat" | Not in either abstract. The chemistry was in hand odor, saliva and breath from an unreplicated dissertation | "One group reported menthone among compounds found only in samples taken after seizures (Davis, 2017), and proposed it as the key odor (Maa et al., 2021b)" |
 | "Dogs couldn't distinguish fear sweat" | Direction is right, but the sample is tiny | "Dogs trained on seizure scent also flagged fear sweat from 4 of 5 people without epilepsy (Maa et al., 2021b)" |
 
+## 2. Other studies of odor or volatiles around seizures
+
+**Menthone does not appear in any human seizure study outside the FIU / Canine Assistants / Denver / Know Biological group.** Most of the others never tried to name compounds, so this is missing evidence, not a negative result.
+
+### Human studies
+
+- **Catala 2019 [Full].** Five trained dogs, five patients. Each dog chose among seven cans: one seizure sample, two exercise samples and four calm samples. Sensitivity was 67–100% and specificity 95–100%. Samples were taken during or within 5 minutes of a seizure. No chemistry was done, and the authors made no claim about warning before a seizure.
+- **Catala 2020 [Full].** Fourteen patients, 61 averaged samples, selected ion flow tube mass spectrometry (SIFT-MS). A classification tree got 92% right in training but **75% in leave-one-out cross-validation** (sensitivity 75%, specificity 76%).
+  - The earliest pre-seizure samples were taken a median of 277 minutes before the seizure.
+  - The main group comparison missed significance (p = 0.056).
+  - The authors say they "still do not know which biomarker underlies these findings". Menthone is never mentioned.
+  - Protonated menthone sits at m/z 155 ([Malásková 2019](https://doi.org/10.1088/1752-7163/ab26e2) [Abstract]). None of the model's eight selected ions is at 155. One, m/z 137, is a mass typical of monoterpenes. This is my reading, not the authors'.
+- **Powell 2021 [Full].** Nineteen untrained pet dogs smelled sweat from three women with epilepsy, taken before, during and 6 hours after seizures. Dogs stared more at seizure-related odor than at controls (p < 0.0029). The authors mention menthone only by citing Maa 2021b. Dogs reacted even to the 6-hour sample, which weakens the timing claim.
+- **Pirrone 2026 [Abstract].** Thirty untrained dogs, sweat from **one** donor. Dogs went to the seizure odor first more often than chance (p = 0.029), but did not stay longer. No chemistry reported in the abstract.
+- **van Dartel 2020 [Abstract].** Electronic nose on breath, 74 patients and 110 controls. Accuracy 71%. The authors suspect the model mainly detected epilepsy medication. It compared people, not moments around seizures.
+- **Sandia / Know Biological [Page].** A miniature gas chromatograph reportedly found the target compounds in a skin sample taken 22 minutes before one seizure. A company update reports menthone 15 minutes before a seizure. These are single anecdotes with no published sample size, controls or false-positive rate.
+
+### Animal study
+
+- **Fujita 2019 [Full].** Urine from 16 kindled (epileptic) and 15 control mice, by SPME-GC-MS. Thirteen volatiles differed. The best predictors were methanethiol, dimethyl disulfide and 2-butanone. Menthone is not mentioned.
+
+### Trials and reviews
+
+- **ICONE trial, [NCT05865561](https://clinicaltrials.gov/study/NCT05865561) [Page].** A French study sampling skin volatiles every 3 hours plus during seizures. It is the closest thing to an independent test. It was **terminated for insufficient enrollment** (45 enrolled, ended May 2026) and has posted no results.
+- **Dutch electronic-nose pilot, [trial 55086](https://onderzoekmetmensen.nl/en/trial/55086) [Page].** Breath and body odor for within-person seizure prediction. Recruitment has stopped. I found no results.
+- **Luff 2024 review [Full].** Finds a "lack of well-controlled, prospective studies" and inconsistent alert timings. The review never mentions menthone.
+- **Bearden 2026 review [Abstract].** Proposes that seizure odors come from oxidative stress and fat breakdown. It says the complete pathway "has not been experimentally validated". Fat breakdown makes aldehydes and similar compounds, and I know of no route from it to menthone.
+
+## 3. Menthone in normal sweat and skin
+
+**I found no published menthone concentration for human sweat or skin.** This is the most important gap for the sensor design.
+
+### What baseline data exist
+
+- **Lucchi 2024 [Full, plus supplementary data].** Forehead volatiles from 35 healthy women, before and after stress. This is the most useful dataset I found.
+  - Menthone was detected in **0 of 35 women before stress and 1 of 35 after**. Menthol was in 2 of 35 before and 1 of 35 after. I counted these from Supplementary Table S3.
+  - The one woman with menthone also had menthol in both samples, which fits a mint or cosmetic source.
+  - The authors list menthone's likely origin as **cosmetics**.
+  - Participants had been told to avoid mint, cosmetics and perfume for 24 hours. With mint controlled, menthone was nearly absent.
+- **Mitra 2022 [Full].** Systematic review of skin volatiles. In healthy skin, only 13% of compounds were likely made by the body, 46% came from outside and 41% were mixed. Menthone is not named in the paper or its supplement.
+- **Boudard 2025 [Full].** A body-odor sampling methods study using high-resolution GC×GC. Menthone is not mentioned.
+- **Drabińska 2021 [Abstract].** Database of volatiles from healthy people, with 623 from skin. The compound table is paywalled, so whether it lists menthone is UNVERIFIED.
+
+### Everyday sources
+
+| Source | Evidence |
+|---|---|
+| Peppermint oil | 13–32% menthone by specification; 10 batches averaged 21.6% ([EFSA 2025](https://doi.org/10.2903/j.efsa.2025.9076) [Full]) |
+| Food flavoring | Estimated intake 1,000 µg per person per day in Europe, 2,500 µg in the US ([JECFA, WHO Food Additives Series 42](https://inchem.org/documents/jecfa/jecmono/v042je21.htm) [Full]). Based on 1987 and 1995 production data |
+| Toothpaste and mouthwash | Exhaled menthone rose after both in 10 volunteers (Vadhwana 2020 [Abstract]) |
+| Chewing gum | More than half of released menthol and menthone was recovered in breath and saliva (*Physiol Behav* 2004, [10.1016/j.physbeh.2004.04.061](https://doi.org/10.1016/j.physbeh.2004.04.061) [Abstract]) |
+| Cosmetics | Listed as the likely origin of skin menthone (Lucchi 2024 [Full]) |
+
+### How long mint exposure lasts
+
+- After one peppermint capsule, breath menthone took an average of **418 minutes** (about 7 hours) to return to baseline in a 30-person, three-lab study (Wilkinson 2021 [Abstract]).
+- In a five-person pilot, extrapolation gave **39 ± 19 hours** (Henderson 2020 [Full]). The authors say this is illustrative, not a benchmark.
+- These are breath values. I found no equivalent washout data for sweat or skin.
+
+## 4. Does menthone rise with fear, stress or emotion?
+
+**Fear and stress do change body odor. No chemical study I opened shows that menthone is part of that change.**
+
+| Study | Sample | What changed | Menthone? |
+|---|---|---|---|
+| Maa 2021b [Abstract] | 5, then 11 people | Dogs flagged fear sweat as seizure scent | Inferred, not reported as measured |
+| Smeets 2020 [Full] | 24 men, fear / happy / neutral, GC×GC-MS, 1,655 peaks | Aldehydes, ketones, esters, cyclic molecules | Not mentioned in the article |
+| de Groot 2020 [Full] | 36 men | Higher fear gave more sweat and more total volatiles | Not measured by compound |
+| de Groot 2023 [Full] | Pooled fear and neutral sweat | No visible GC-MS difference between pools | Not mentioned |
+| Wunder 2025 [Full, plus supplement] | Anxiety vs neutral sweat | Several compounds higher; carboxylic acids drove the anxiety odor | Not mentioned |
+| Lucchi 2024 [Full, plus data] | 35 women, mental stress | 3 volatiles in one test, 14 in another; mostly alkanes | 0/35 before, 1/35 after |
+| Martin 2016 [Abstract] | 15 adults, mental stress | Benzoic and decanoic acid up; 3-carene **down 97%** | Not named |
+| Somphot 2025 [Full, plus supplement] | 44 firefighters | Six features for high stress | Not mentioned (menthol is) |
+
+Two dog studies support stress odor in general without naming compounds:
+
+- Wilson 2022 [Abstract]: four dogs told stress samples from baseline samples with 93.75% accuracy (36 people).
+- Kiiroja 2024 [Abstract]: two dogs reached about 90% on breath samples in a discrimination task, and 74% and 81% in a detection task (26 people).
+
+**What this means for Checkpoint 1.** It is reasonable to say a sweat-odor signal may be non-specific for seizures. It is not established that menthone itself rises with fear. The draft should say "dogs trained on seizure scent also flagged fear sweat", not "menthone rises with fear".
+
