@@ -139,6 +139,8 @@ So humidity could be a larger error than the NanoVNA's own noise. That is why th
 | Itaconic acid, 100 g | $39.40, **sold out** ([Chem-Impex](https://www.chemimpex.com/products/36553)) [Page] | Lower-hazard acid monomer |
 | AIBN initiator, 5 g | $25.00 ([Chem-Impex](https://www.chemimpex.com/products/36105)) [Page] | Backup if DMPA is unavailable; needs heat and cold storage |
 
+**A second coating to consider: styrene with divinylbenzene.** Report 02 recommends it because it is the chemistry already shown to sense terpenes in air, and it reacts less to humidity. It is **not priced or included** in the $919.26. Both are hazardous liquids, so they need the same school approval. Price them before finalizing the budget.
+
 Methacrylic acid is a placeholder. If Phase 1 ranks another monomer first, swap it in, provided the safety reviewer agrees.
 
 ## 5. Making known vapor concentrations
