@@ -39,7 +39,7 @@ Both Maa papers are open access (CC BY-NC-ND), so a person can read them free at
 | Average warning phase | 68.2 min | [Abstract] |
 | Average fade after seizure | 81 min (range 9 to 123 min) | average [Abstract], range [Index] |
 | Hourly-sampling part | about 10 subjects; 8 subjects with 75 seizures and 225 seizure sweat observations analyzed | [Index] |
-| Hourly-sampling 2x2 table | 161 / 24 / 64 / 241, giving 72% sensitivity and 91% specificity | [Index] |
+| Hourly-sampling 2x2 table | 161 / 24 / 64 / 241, giving 72% sensitivity (161/225) and 91% specificity (241/265). The excerpt had no column labels, so the layout is inferred from the matching percentages | [Index] |
 | Dogs | 13 | Luff 2024 [Full] |
 
 **Three cautions about these numbers:**
@@ -169,3 +169,122 @@ Two dog studies support stress odor in general without naming compounds:
 
 **What this means for Checkpoint 1.** It is reasonable to say a sweat-odor signal may be non-specific for seizures. It is not established that menthone itself rises with fear. The draft should say "dogs trained on seizure scent also flagged fear sweat", not "menthone rises with fear".
 
+## 5. What contradicts or weakens the menthone link
+
+Ordered from most to least serious, in my judgment.
+
+1. **The "seizure-only" compounds look like mint and fragrance.**
+   - Four of the nine are peppermint-oil components: menthone, menthyl acetate, β-bourbonene and β-cubebene ([EFSA 2025](https://doi.org/10.2903/j.efsa.2025.9076) [Full]).
+   - A fifth, 4-tert-butylcyclohexyl acetate, is a fragrance ingredient (Politano 2012 [Abstract]).
+   - Menthone was found in saliva and breath as well as on hands, which fits oral mint exposure.
+   - This does not prove contamination. It does mean any claim needs mint and fragrance controls. I could not check what controls Davis used.
+2. **No independent chemical replication.** The one mass-spectrometry study from another group named no compound. I found two independent trials. One was terminated early, and I found no results from either.
+3. **The discovery sample was tiny.** Reportedly 11 patients, with many compounds screened. Chance findings are a real risk in that setting. Menthone was first identified *after* seizures, not before them.
+4. **The later evidence is partly circular.** Dogs were trained on a lab mixture containing menthone, then used as the detector. A positive dog response shows the scent is recognized. It does not show menthone is present in the sweat.
+5. **The body has no known way to make menthone.** The authors reportedly concede this [Index]. A dietary source released on demand during seizures is a hypothesis with no direct test that I found.
+6. **Prediction is statistically weak.** The key odds ratio has a 95% CI of 0.98 to 21.69.
+7. **The fear story is not fully consistent.** If fear alone produced the scent, nonepileptic seizures might be expected to trigger it often, since they are commonly linked with distress. Only 1 of 19 did. This is my inference, and 19 events is few.
+8. **Some seizure dogs were responding to other things.** Luff 2024 [Full] describes a small video-EEG study (Ortiz 2005) in which one dog appeared to reinforce a patient's nonepileptic events. This bears on live alerting dogs, not on scent samples.
+
+One point sometimes raised does **not** count either way: menthone *derivatives* act as anticonvulsants in mice (Jain 2010 and 2011 [Abstract]). Those are synthetic compounds given as drugs.
+
+### Consequences for the project
+
+- **Call Checkpoint 1 a hypothesis.** Suggested wording: "menthone, a proposed but unreplicated seizure-odor marker".
+- **The target concentration is unknown.** Without a skin menthone level, no one can say whether a sensor is sensitive enough. The one published menthone sensor aimed at seizures detects down to 0.3 mM, tested in buffer solution rather than sweat vapor (Hu 2025 [Abstract]).
+- **Test against mint, not only menthol.** Peppermint oil vapor, mint toothpaste and gum are the realistic interferents for Phase 4.
+- **Model a realistic Checkpoint 1 in Phase 3.** Two illustrative calculations from the dog numbers, which may not transfer to a sensor:
+  - If the gate catches 78.7% of seizures and EEG catches 90% inside the window, EEG must still catch about 43% *outside* it to reach 80% overall.
+  - A 9% false-positive rate per sample [Index], sampled hourly, opens about 2 false windows a day. At 90 minutes each, that is roughly 3 hours a day at the sensitive EEG threshold.
+- **The 90-minute window is a choice, not a finding.** The 68-minute figure is an average. I could not find its spread.
+- **The two-checkpoint idea does not depend on menthone.** It would still hold with any early, non-specific signal, such as heart rate or a general odor sensor. Saying so makes the proposal more robust.
+
+## Table of studies
+
+| Citation | Sample | Compounds | Key result | Limitation |
+|---|---|---|---|---|
+| Davis 2017, PhD dissertation, FIU [Abstract] | Reportedly 11 patients [Page]; hand odor, saliva, breath | Menthone plus eight others | Compounds found only in postictal samples | Not peer-reviewed as a paper; tiny; mint controls unknown |
+| Maa 2021a, *Epilepsy Behav* 115:107690 [Abstract] | 60 patients; 298 ictal of 680 observations | None named in abstract | OR 14.89 (9.27–23.90) ictal vs interictal; scent before 78.7% of seizures | Prediction CI includes 1; dogs, not chemistry |
+| Maa 2021b, *Epilepsy Behav* 121:108078 [Abstract] | 5, then 11 people | Menthone, inferred | Fear sweat flagged in 4 of 5; sensitivity 82%, specificity 100% | Very small; same dog team; no fear-sweat chemistry in abstract |
+| Catala 2019, *Sci Rep* 9:4103 [Full] | 5 patients, 5 dogs | None | Sensitivity 67–100%, specificity 95–100% | All patients female; no pre-seizure samples; no chemistry |
+| Catala 2020, *Sci Rep* 10:18365 [Full] | 14 patients, 61 samples | None named; 8 ion signals | 75% correct in cross-validation; samples up to ~4.6 h ahead | p = 0.056; no external test set |
+| Powell 2021, *Animals* 11:2267 [Full] | 3 patients, 19 pet dogs | None | Dogs stared more at seizure odor (p < 0.0029) | 3 donors, all female; response persisted at 6 h |
+| Pirrone 2026, *Ann Ist Super Sanita* 62:179 [Abstract] | 1 donor, 30 dogs | None | First approach to seizure odor above chance (p = 0.029) | Single donor; no sustained interest |
+| van Dartel 2020, *J Breath Res* 14:031001 [Abstract] | 74 patients, 110 controls | None (electronic nose) | 71% accuracy, epilepsy vs none | Probably detecting medication; not seizure-timed |
+| Fujita 2019, *Sci Rep* 9:10586 [Full] | 16 epileptic, 15 control mice | 13 urinary volatiles, not menthone | Groups separated | Mice, urine, chronic epilepsy |
+| NCT05865561 (ICONE) [Page] | 45 enrolled | Not reported | None posted | Terminated, insufficient enrollment |
+| Lucchi 2024, *Sci Rep* 14:7238 [Full] | 35 healthy women | 198 volatiles, menthone included | Menthone in 0/35 before and 1/35 after stress | Women only; forehead only; mint banned for 24 h |
+| Smeets 2020, *Metabolites* 10:84 [Full] | 24 men | Aldehydes, ketones, esters, cyclic molecules | Fear and neutral sweat differ | Compounds only tentatively assigned; Unilever-funded |
+| Wunder 2025, *Commun Chem* 8:129 [Full] | Anxiety and neutral sweat | Carboxylic acids and others | Several compounds higher in anxiety | Tentative identities |
+| Martin 2016, *J Breath Res* 10:046012 [Abstract] | 15 adults | Benzoic acid, decanoic acid, xylene isomer, 3-carene | Two up, two down with stress | Pilot |
+| Wilkinson 2021, *J Breath Res* 15(2) [Abstract] | 30 healthy adults | Menthone, menthol, eucalyptol, pinenes | Breath menthone back to baseline in 418 min | Breath, not skin |
+
+## UNVERIFIED items
+
+**Need the full text (free at the DOI links, in a browser):**
+
+- [ ] Maa 2021a: hourly-sampling numbers (about 10 subjects, 75 seizures, 225 observations), the 2x2 table, 72% / 91%, and the 9–123 minute range
+- [ ] Maa 2021a: whether 13 dogs did both parts, how the dogs' handlers were blinded, stated limitations, funding, conflicts of interest
+- [ ] Maa 2021a: the nine-compound list, seen only as quoted by a review
+- [ ] Maa 2021b: that menthone's key role rests on a personal communication; that no human synthesis route is known; the conflict statement
+- [ ] Maa 2021b: whether any chemical analysis of fear sweat was done
+- [ ] Any phrase calling menthone "dominant" in seizure sweat
+
+**Need the Davis dissertation PDF ([FIU](https://digitalcommons.fiu.edu/etd/3520)):**
+
+- [ ] Number of patients (11 per IEEE Spectrum) and of samples (495 per a search excerpt)
+- [ ] Any menthone concentration or peak area
+- [ ] Controls for mint, toothpaste, perfume and hospital products
+- [ ] Number of volatiles found: 8, 9 or 11
+
+**Not found anywhere:**
+
+- [ ] A baseline menthone concentration in human sweat or skin gas
+- [ ] The spread of the 68-minute warning time
+- [ ] Results from the ICONE trial or the Dutch electronic-nose pilot
+- [ ] Any independent chemical replication of menthone in seizure sweat
+- [ ] Whether the healthy-human volatile databases (de Lacy Costello 2014, Drabińska 2021) list menthone for skin
+
+**Company or press claims only:**
+
+- [ ] Menthone detected 15 minutes, and target compounds 22 minutes, before a seizure
+
+## Source list
+
+Maa papers, Davis, EFSA, JECFA, patents, registry entries and news pages are linked where they appear above.
+
+| Source | DOI | Opened as |
+|---|---|---|
+| Bearden DJ et al. 2026, *Epilepsy Res* 228:107948 | [10.1016/j.eplepsyres.2026.107948](https://doi.org/10.1016/j.eplepsyres.2026.107948) | Abstract |
+| Boudard E et al. 2025, *Anal Bioanal Chem* 417:3177 | [10.1007/s00216-025-05857-5](https://doi.org/10.1007/s00216-025-05857-5) | Full |
+| Catala A et al. 2019, *Sci Rep* 9:4103 | [10.1038/s41598-019-40721-4](https://doi.org/10.1038/s41598-019-40721-4) | Full |
+| Catala A et al. 2020, *Sci Rep* 10:18365 | [10.1038/s41598-020-75478-8](https://doi.org/10.1038/s41598-020-75478-8) | Full |
+| de Groot JHB et al. 2020, *Phil Trans R Soc B* 375:20190271 | [10.1098/rstb.2019.0271](https://doi.org/10.1098/rstb.2019.0271) | Full |
+| de Groot JHB et al. 2023, *Chem Senses* | [10.1093/chemse/bjad046](https://doi.org/10.1093/chemse/bjad046) | Full |
+| Drabińska N et al. 2021, *J Breath Res* 15(3) | [10.1088/1752-7163/abf1d0](https://doi.org/10.1088/1752-7163/abf1d0) | Abstract |
+| Fujita A et al. 2019, *Sci Rep* 9:10586 | [10.1038/s41598-019-46373-8](https://doi.org/10.1038/s41598-019-46373-8) | Full |
+| Haahr AM et al. 2004, *Physiol Behav* 82:531 | [10.1016/j.physbeh.2004.04.061](https://doi.org/10.1016/j.physbeh.2004.04.061) | Abstract |
+| Henderson B et al. 2020, *J Breath Res* 14:046008 | [10.1088/1752-7163/aba130](https://doi.org/10.1088/1752-7163/aba130) | Full |
+| Hu Z et al. 2025, *Adv Healthc Mater* 14:e2500764 | [10.1002/adhm.202500764](https://doi.org/10.1002/adhm.202500764) | Abstract |
+| Jain J et al. 2010, *Med Chem* 6:44 | [10.2174/157340610791208727](https://doi.org/10.2174/157340610791208727) | Abstract |
+| Jain J et al. 2011, *Med Chem* 7:56 | [10.2174/157340611794072689](https://doi.org/10.2174/157340611794072689) | Abstract |
+| Kiiroja L et al. 2024, *Front Allergy* 5:1352840 | [10.3389/falgy.2024.1352840](https://doi.org/10.3389/falgy.2024.1352840) | Abstract |
+| Lucchi G et al. 2024, *Sci Rep* 14:7238 | [10.1038/s41598-024-57967-2](https://doi.org/10.1038/s41598-024-57967-2) | Full and data |
+| Luff GC et al. 2024, *Epilepsy Behav* 150:109563 | [10.1016/j.yebeh.2023.109563](https://doi.org/10.1016/j.yebeh.2023.109563) | Full |
+| Malásková M et al. 2019, *J Breath Res* 13:046009 | [10.1088/1752-7163/ab26e2](https://doi.org/10.1088/1752-7163/ab26e2) | Abstract |
+| Martin HJ et al. 2016, *J Breath Res* 10:046012 | [10.1088/1752-7155/10/4/046012](https://doi.org/10.1088/1752-7155/10/4/046012) | Abstract |
+| Mitra A et al. 2022, *Metabolites* 12:824 | [10.3390/metabo12090824](https://doi.org/10.3390/metabo12090824) | Full and supplement |
+| Pirrone F et al. 2026, *Ann Ist Super Sanita* 62:179 | [10.4415/ANN_26_02_10](https://doi.org/10.4415/ANN_26_02_10) | Abstract |
+| Politano VT et al. 2012, *Int J Toxicol* 31:477 | [10.1177/1091581812460865](https://doi.org/10.1177/1091581812460865) | Abstract |
+| Powell NA et al. 2021, *Animals* 11:2267 | [10.3390/ani11082267](https://doi.org/10.3390/ani11082267) | Full |
+| Smeets MAM et al. 2020, *Metabolites* 10:84 | [10.3390/metabo10030084](https://doi.org/10.3390/metabo10030084) | Full |
+| Somphot T et al. 2025, *J Occup Med Toxicol* 20:42 | [10.1186/s12995-025-00486-1](https://doi.org/10.1186/s12995-025-00486-1) | Full and supplement |
+| Vadhwana B et al. 2020, *Rapid Commun Mass Spectrom* 34:e8706 | [10.1002/rcm.8706](https://doi.org/10.1002/rcm.8706) | Abstract |
+| van Dartel D et al. 2020, *J Breath Res* 14:031001 | [10.1088/1752-7163/ab6f14](https://doi.org/10.1088/1752-7163/ab6f14) | Abstract |
+| Wilkinson M et al. 2021, *J Breath Res* 15(2) | [10.1088/1752-7163/abd28c](https://doi.org/10.1088/1752-7163/abd28c) | Abstract |
+| Wilson C et al. 2022, *PLoS One* 17:e0274143 | [10.1371/journal.pone.0274143](https://doi.org/10.1371/journal.pone.0274143) | Abstract |
+| Wunder A et al. 2025, *Commun Chem* 8:129 | [10.1038/s42004-025-01512-3](https://doi.org/10.1038/s42004-025-01512-3) | Full and supplement |
+
+## Search notes
+
+I searched PubMed, Europe PMC full text, OpenAlex citation lists for both Maa papers and the Davis dissertation, Crossref and the open web. "Not mentioned" for a [Full] source means a text search for "menthone" returned nothing. It does not prove the compound was absent from the samples. `BRIEF.md` was empty in the repository, so I worked from the brief supplied in the session.
